@@ -1,0 +1,58 @@
+{
+  "name": "Assessment",
+  "type": "object",
+  "properties": {
+    "roof_area": {
+      "type": "number",
+      "description": "Roof area in square meters"
+    },
+    "location_lat": {
+      "type": "number",
+      "description": "Latitude of the location"
+    },
+    "location_lng": {
+      "type": "number",
+      "description": "Longitude of the location"
+    },
+    "location_name": {
+      "type": "string",
+      "description": "Name/address of the location"
+    },
+    "dwellers_count": {
+      "type": "number",
+      "description": "Number of people in the household"
+    },
+    "open_space": {
+      "type": "number",
+      "description": "Available open space in square meters"
+    },
+    "feasibility_score": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "description": "Calculated feasibility score"
+    },
+    "recommended_structure": {
+      "type": "string",
+      "description": "Recommended harvesting structure type"
+    },
+    "estimated_cost": {
+      "type": "number",
+      "description": "Estimated cost in USD"
+    },
+    "water_yield": {
+      "type": "number",
+      "description": "Estimated annual water yield in liters"
+    }
+  },
+  "required": [
+    "roof_area",
+    "location_lat",
+    "location_lng",
+    "dwellers_count",
+    "open_space"
+  ]
+}
